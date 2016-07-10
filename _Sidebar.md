@@ -1,4 +1,4 @@
-[[[http://www.esds.ac.uk/images/ukds_symbol.gif|alt="UKDS Logo"|height=125px|width=120px]]](https://www.ukdataservice.ac.uk/)
+[[[http://www.esds.ac.uk/images/ukds_symbol.gif|alt="UKDS Logo"|height=210px|width=210px]]](https://www.ukdataservice.ac.uk/)
 
 ## UK Data Service 
 
